@@ -51,7 +51,7 @@ export default function Login() {
       <div className="w-full max-w-md bg-[#1c1c1c] rounded-2xl p-8 shadow-xl">
 
         <h1 className="text-3xl font-bold text-white text-center">
-          FruitParty
+          FruitLoops
         </h1>
 
         <p className="text-gray-400 text-center mt-2">
